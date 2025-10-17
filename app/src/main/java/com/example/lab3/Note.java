@@ -1,13 +1,35 @@
 package com.example.lab3;
 
-public class Note {
-    String title;
-    String context;
-    String createdDate;
+public abstract class Note {
+    public String title;
+    public String createdDate;
+    public String textContent;
 
-    public void getSummary(){
-        System.out.println(title);
-        System.out.println(context);
-        System.out.println(createdDate);
+    //getter
+    public String getTitle(){
+        return title;
     }
+    public String getCreatedDate(){
+        return createdDate;
+    }
+    //setter
+    public void setTitle(String newTitle){
+        this.title = newTitle;
+    }
+    public void setCreatedDate(String newCreatedDate){
+        this.createdDate = newCreatedDate;
+    }
+    public String getTextContent(){
+        return textContent;
+    }
+
+    //setter
+    public void setTextContent(String newContent){
+        this.textContent = newContent;
+    }
+
+    public   String getSummary(){
+        return title+":"+textContent+"("+createdDate+")";
+    }
+
 }
